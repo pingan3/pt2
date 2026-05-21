@@ -1,9 +1,9 @@
-numpy==1.21.6
+numpy==1.22.0
 numba==0.55.1
 matplotlib==3.3.4
 scipy==1.8.0
 statsmodels==0.13.5
-pytorch-lightning==1.9.5
+pytorch-lightning==2.6.1
 pytorch-forecasting==0.10.3
 sympy==1.12.1
 reformer_pytorch==1.4.4
